@@ -12,3 +12,11 @@ Estudio Ingeniería en IA y me interesa el \*\*procesamiento de lenguaje natural
 
 \- \[Práctica 3: README del proyecto](practica-3/README.md)
 
+
+
+
+
+\## Mi proyecto
+
+\[Repositorio del equipo A1] (https://github.com/Boa2671/portafolio-herramientas-ia)
+
