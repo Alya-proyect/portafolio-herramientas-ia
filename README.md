@@ -1,22 +1,17 @@
-\# Portafolio de Uriel Gutierrez
+# Portafolio de Uriel Gutiérrez
+Herramientas de Procesamiento para IA · Grupo A · Ibero León · Otoño 2026
 
-Herramientas de Procesamiento para IA · Ibero León · Otoño 2026
+## Sobre mí
+Estudio Ingeniería en IA y me interesa el **procesamiento de lenguaje natural**.
 
-\## Sobre mí
+## Prácticas
+- [Ficha del proyecto con diagrama (prácticas 2 y 3)](https://github.com/Alya-proyect/portafolio-herramientas-ia/tree/main/practica-3)
+- [Mis comandos de terminal y Git (Práctica 4)](https://github.com/Alya-proyect/portafolio-herramientas-ia/blob/main/notas/Comandos.md)
 
-Estudio Ingeniería en IA y me interesa el \*\*procesamiento de lenguaje natural\*\*.
+## Mi proyecto
+[Repositorio del equipo 2 - Tutor para estudiantes](https://github.com/Boa2671/in1050-2-tutor)
 
-
-
-\## Prácticas
-
-\- \[Práctica 3: README del proyecto](practica-3/README.md)
-
-
-
+[Cuenta de GitHub: @Alya-proyect](https://github.com/Alya-proyect)
 
 
-\## Mi proyecto
-
-\[Repositorio del equipo A1] (https://github.com/Boa2671/portafolio-herramientas-ia)
 
