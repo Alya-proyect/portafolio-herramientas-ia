@@ -9,3 +9,4 @@ Aplicación web desarrollada con **Gradio** que clasifica imágenes mediante **M
    cd extra-parcial-3
    python -m venv .venv
    source .venv/Scripts/activate
+   
