@@ -15,7 +15,8 @@ Estudio Ingeniería en IA y me interesa el **procesamiento de lenguaje natural**
 [Repositorio del equipo 2 - Tutor para estudiantes](https://github.com/Boa2671/in1050-2-tutor)
 
 [Cuenta de GitHub: @Alya-proyect](https://github.com/Alya-proyect)
-[Space de mi equipo]()
+
+[Space de mi equipo:]()
 
 
 
